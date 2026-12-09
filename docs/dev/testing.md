@@ -52,8 +52,7 @@ other as contacts, and try Mute, Camera off and End. Then report what you saw wi
 names and IDs before sharing any of it).
 
 Watch and Go live are on by default on the PC (`MESHLIVE_WATCH=0` / `MESHLIVE_GO_LIVE=0` turn them off). The phone
-needs Settings > Connection
-> **Find PCs** and **PC live streams**, which are off by default. The phone must support extended Bluetooth scanning.
+needs Settings > Advanced > Connection > **Find PCs** and **PC live streams**, which are off by default. The phone must support extended Bluetooth scanning.
 
 ### Opt-in native checks
 

@@ -64,7 +64,7 @@ In scope:
 - **Protocol, identity and encryption** as implemented here: the BMH2 and BMH3 handshakes, BMS1 hop and BME1 endpoint
   records, key agreement, signatures, replay and ordering protection, identity verification and verification codes.
 - **Calls**, including relayed calls, and the audio and video carried inside them.
-- **Live streams** (experimental): admission, source binding, signed audio-only records, forwarded-stream grants.
+- **Live streams** (beta): admission, source binding, signed audio-only records, forwarded-stream grants.
 - **Discovery privacy**: anything that lets a nearby listener link this PC's rotating IDs or learn its identity beyond
   the stated limits, including the adapter allowlist in `src/qw_policy.rs`.
 - **Local storage**: the CNG identity key, DPAPI-sealed stores, crash reports, diagnostics export.

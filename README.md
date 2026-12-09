@@ -20,7 +20,7 @@ No internet, no SIM, no account.
 
 <a href="docs/dev/building.md"><img alt="Build from source" src="https://img.shields.io/badge/Build_from_source-Windows_11_x64-181717?style=for-the-badge&logo=rust&logoColor=white" /></a>
 
-<p>Downloads for every platform (Windows, Android, iPhone, Mac): <a href="https://meshlive.github.io"><b>meshlive.github.io</b></a></p>
+<p>Downloads (Windows, Android, iPhone; Mac coming soon): <a href="https://meshlive.github.io"><b>meshlive.github.io</b></a></p>
 
 <sub>Free · open source · beta · <a href="docs/user-guide.md">User guide</a> · <a href="docs/devices.md">Which PCs work</a></sub>
 
@@ -98,7 +98,7 @@ iPhone app (on the App Store) or the Mac app have not been tested yet. The detai
 
 ## Requirements
 
-- **Windows 11, 64-bit (x64).** Receiving calls and the live-stream experiments need **Windows 11 version 24H2 or
+- **Windows 11, 64-bit (x64).** Receiving calls and Live (watching and going live) need **Windows 11 version 24H2 or
   newer**. Windows 10 (version 2004 or newer) is a build target but has not been tested.
 - **Bluetooth Low Energy.** Calling a phone has been tested with an Intel adapter; other adapters are not verified yet. **Receiving calls** needs an adapter that is on
   the [measured privacy allowlist](docs/devices.md#bluetooth-adapters) (today: Intel adapters), because Windows

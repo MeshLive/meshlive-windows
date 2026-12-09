@@ -22,7 +22,7 @@ MeshLive for Windows is in **beta**. Download the tester zip from the
 ### Microsoft Store (coming soon)
 
 MeshLive is coming soon to the Microsoft Store. The Store will install it, keep it up to date and sign it, so Windows
-trusts it. Downloads for every platform (Windows, Android, iPhone, Mac) are listed on
+trusts it. Downloads (Windows, Android, iPhone; Mac coming soon) are listed on
 [meshlive.github.io](https://meshlive.github.io).
 
 ### Release zip (testers)
@@ -113,8 +113,8 @@ default). Despite its name, it also lets the phone find Windows PCs.
   - Receiving calls needs Windows 11 version 24H2 or newer and a Bluetooth adapter that supports it. Settings shows
     the reason under Allow calls if this PC cannot receive calls. Calling out works on more PCs.
 - **A phone doesn't list this PC's live stream, or this PC can't watch a phone.** Live streams between a phone and a
-  PC need the phone's MeshLive > Settings > Advanced > Experiments > **Find PCs** and **PC live streams**. Both are
-  off by default on Android.
+  PC need the phone's MeshLive > Settings > Advanced > Connection > **Find PCs** and **PC live streams** (both marked
+  experimental and off by default on Android).
 - **A video call this PC places shows one phone's video at a few frames per second.** Some phones (an ASUS on Android 11
   in our tests) cannot keep up with the slower Bluetooth timing Windows uses while a video call starts. Call the PC from
   that phone instead; calls in that direction were not affected. Voice calls the PC places use the faster timing from

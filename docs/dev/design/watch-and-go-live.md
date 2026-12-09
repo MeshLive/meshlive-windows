@@ -2,7 +2,7 @@
 
 **2026-10-22 implementation note:** Android's design records (`docs/dev/decisions/` in meshlive-android), Design QV
 revision 4, supersedes this retained revision 2 draft. Kind 1/2 use the full
-23-byte forms. The default-off Watch and Go live experiments use F1, with only
+23-byte forms. Watch and Go live (on by default since 0.2.1) use F1, with only
 one announcing provider. Current implementation status and the open W5-W8
 checks are in [testing.md](../testing.md). This historical draft is preserved.
 

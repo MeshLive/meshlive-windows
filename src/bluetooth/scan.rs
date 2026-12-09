@@ -38,7 +38,7 @@ const MAX_UUIDS: usize = 8;
 pub struct ScanOptions {
     /// Rotating discovery IDs: version 5 and compact version 2 become visible.
     pub rotating: bool,
-    /// Experimental iPhone compact discovery (off by default on Android).
+    /// Compact (one-UUID) discovery, as Android's Find iPhones reads it (on by default on Android since 2026-10-17).
     pub compact: bool,
 }
 

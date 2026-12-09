@@ -160,9 +160,10 @@ pub fn compact_uuid(offer: &Announcement) -> Result<[u8; 16], Error> {
     value.compact().map_err(Error::Discovery)
 }
 
-/// Experimental MESHLIVE_COMPACT_OFFER: the PC also announces its call offer
-/// as a compact v2 service UUID (legacy advert) for phones without extended
-/// scanning. On by default; `MESHLIVE_COMPACT_OFFER=0` is the off arm.
+/// MESHLIVE_COMPACT_OFFER (on by default since the first release; promoted
+/// 2026-12-09): the PC also announces its call offer as a compact v2 service
+/// UUID (legacy advert) for phones without extended scanning.
+/// `MESHLIVE_COMPACT_OFFER=0` is the control arm.
 pub fn compact_offer_enabled() -> bool {
     compact_offer_switch(std::env::var("MESHLIVE_COMPACT_OFFER").ok().as_deref())
 }

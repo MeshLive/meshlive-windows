@@ -169,7 +169,7 @@ pub struct Peripheral {
     /// The current announcement provider (replaced at every rotating-ID change).
     offer: Arc<Mutex<Option<Announcer>>>,
     /// The compact call-offer alias of the same offer (`advertise::pc_compact_alias`,
-    /// Experimental MESHLIVE_COMPACT_OFFER): a second provider whose UUID is
+    /// MESHLIVE_COMPACT_OFFER, on by default): a second provider whose UUID is
     /// the compact v2 call offer, so phones without extended scanning see this
     /// PC in a legacy UUID-list advert. Started and stopped with `offer`.
     alias: Arc<Mutex<Option<Announcer>>>,
